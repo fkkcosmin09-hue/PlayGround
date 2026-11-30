@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"/><meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no"/><title>Grand Heist</title>
+<link rel="stylesheet" href="style.css"/></head>
+<body>
+<canvas id="game"></canvas>
+<div id="scanlines"></div>
+<div id="hud">
+  <div id="wanted"><span>WANTED</span><div id="stars"></div></div>
+  <div id="cash">$000125</div>
+  <div id="health"><span>♥</span><div class="bar"><i id="healthFill"></i></div></div>
+</div>
+<div id="mission" class="panel"><small>MISSION</small><b id="missionTitle">THE FIRST SCORE</b><p id="missionText">Go to the yellow marker.</p></div>
+<div id="hint"></div>
+<div id="minimap"><canvas id="map" width="180" height="180"></canvas></div>
+<div id="start">
+  <div class="logo"><span>GRAND</span><b>HEIST</b><i>LOS PALMAS</i></div>
+  <button id="play">ENTER THE CITY</button>
+  <div class="keys">WASD / ARROWS — MOVE &nbsp; • &nbsp; E — ENTER / EXIT &nbsp; • &nbsp; SHIFT — BOOST</div>
+</div>
+<div id="touch">
+  <div id="stick"><i></i></div>
+  <button id="action" class="touchbtn">E</button>
+  <button id="boost" class="touchbtn">⇧</button>
+</div>
+<script src="game.js"></script>
+</body>
+</html>
